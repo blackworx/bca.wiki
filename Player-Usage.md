@@ -1,5 +1,5 @@
 # Code sample
-To run an animation in an endless loop add add following code to your project
+To run an animation in an endless loop add following code to your project
 
     ...
     BCA.Player.Instance.EndlessRepeat = true;
